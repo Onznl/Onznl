@@ -9,7 +9,7 @@ This blend gives me a strong logical and analytical mindset, along with a practi
 🚀 About Me
 
 - 🔍 **Current Focus:** Starting my tech journey and diving deep into software development.
-- 🛠️ **Technical Background:** Mechatronics (Senai Resende, 2025).
+- 🛠️ **Technical Background:** Mechatronics (Senai, 2025).
 - 🎓 **Higher Education:** B.S. in Software Engineering (In Progress).
 - 💡 **Interests:** Web Development, Programming Logic, Automation, and Software Solutions.
 
