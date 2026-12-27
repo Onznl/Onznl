@@ -22,8 +22,6 @@ Currently building hands-on projects and practicing with:
 - **HTML5** & **CSS3** (Web structure and styling)
 - **Python** (Programming logic, scripting, and fundamentals)
 
-Co-Developers/Ceo Vourcher
-
 
  📫 Connect with me
 
